@@ -1,0 +1,6 @@
+{
+  "name": "Magic 8 Ball",
+  "description": "A tactile Magic 8 Ball fortune teller with CSS shake animations, click interaction, and phone motion detection, ready for GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
